@@ -1,0 +1,1578 @@
+{
+  "surveys": [
+    {
+      "id": 1,
+      "title": "Математика тесті - 10 түрлі сұрақ",
+      "description": "10 түрлі сұрақ типімен математика тесті",
+      "questions": [
+        {
+          "type": "radiogroup",
+          "name": "q1",
+          "title": "$2 + 2 = ?$ (бір дұрыс жауап)",
+          "isRequired": true,
+          "choices": [
+            {
+              "value": "3",
+              "text": "3"
+            },
+            {
+              "value": "4",
+              "text": "4"
+            },
+            {
+              "value": "5",
+              "text": "5"
+            },
+            {
+              "value": "6",
+              "text": "6"
+            }
+          ],
+          "correctAnswer": "4"
+        },
+        {
+          "type": "checkbox",
+          "name": "q2",
+          "title": "Жұп сандарды көрсетіңіз (көп дұрыс жауап)",
+          "isRequired": true,
+          "choices": [
+            {
+              "value": "2",
+              "text": "2"
+            },
+            {
+              "value": "4",
+              "text": "4"
+            },
+            {
+              "value": "6",
+              "text": "6"
+            },
+            {
+              "value": "8",
+              "text": "8"
+            },
+            {
+              "value": "3",
+              "text": "3"
+            },
+            {
+              "value": "5",
+              "text": "5"
+            }
+          ],
+          "correctAnswer": [
+            "2",
+            "4",
+            "6",
+            "8"
+          ]
+        },
+        {
+          "type": "dragdrop",
+          "name": "q3",
+          "title": "Сәйкестендіру (математикалық амалдар)",
+          "isRequired": true,
+          "questions": [
+            {
+              "value": "plus",
+              "text": "$+$"
+            },
+            {
+              "value": "times",
+              "text": "$\\times$"
+            },
+            {
+              "value": "div",
+              "text": "$\\div$"
+            },
+            {
+              "value": "minus",
+              "text": "$-$"
+            }
+          ],
+          "choices": [
+            {
+              "value": "add",
+              "text": "Қосу"
+            },
+            {
+              "value": "multiply",
+              "text": "Көбейту"
+            },
+            {
+              "value": "divide",
+              "text": "Бөлу"
+            },
+            {
+              "value": "subtract",
+              "text": "Азайту"
+            }
+          ],
+          "correctAnswer": [
+            "add",
+            "multiply",
+            "divide",
+            "subtract"
+          ]
+        },
+        {
+          "type": "dragdrop",
+          "name": "q4",
+          "title": "Математикалық амалдарды өсу ретімен қойыңыз (drag & drop)",
+          "isRequired": true,
+          "choices": [
+            {
+              "value": "1+1",
+              "text": "1+1 = 2"
+            },
+            {
+              "value": "1*1",
+              "text": "1×1 = 1"
+            },
+            {
+              "value": "1-1",
+              "text": "1-1 = 0"
+            },
+            {
+              "value": "2+2",
+              "text": "2+2 = 4"
+            },
+            {
+              "value": "5-1",
+              "text": "5-1 = 4"
+            }
+          ],
+          "correctAnswer": [
+            "1-1",
+            "1*1",
+            "1+1",
+            "2+2",
+            "5-1"
+          ]
+        },
+        {
+          "type": "imagepicker",
+          "name": "q5",
+          "title": "Геометриялық фигураларды таңдаңыз",
+          "isRequired": true,
+          "choices": [
+            {
+              "value": "circle",
+              "text": "Шеңбер",
+              "imageLink": "/img/1-nusqa/circle.svg"
+            },
+            {
+              "value": "square",
+              "text": "Шаршы",
+              "imageLink": "/img/1-nusqa/square.svg"
+            },
+            {
+              "value": "triangle",
+              "text": "Үшбұрыш",
+              "imageLink": "/img/1-nusqa/triangle.svg"
+            },
+            {
+              "value": "rectangle",
+              "text": "Тіктөртбұрыш",
+              "imageLink": "/img/1-nusqa/rectangle.svg"
+            }
+          ],
+          "correctAnswer": "circle"
+        },
+        {
+          "type": "text",
+          "name": "q6",
+          "title": "$5^2 = ?$ (санды жазу)",
+          "isRequired": true,
+          "inputType": "number",
+          "correctAnswer": 25,
+          "imageLink": "/img/1-nusqa/math-example.svg"
+        },
+        {
+          "type": "text",
+          "name": "q7",
+          "title": "$\\sqrt{16} = ?$ (санды жазу)",
+          "isRequired": true,
+          "inputType": "number",
+          "correctAnswer": 4
+        },
+        {
+          "type": "rating",
+          "name": "q8",
+          "title": "Математиканы қаншалықты жақсы көресіз? (Ликерт шкаласы)",
+          "isRequired": true,
+          "rateMin": 1,
+          "rateMax": 10,
+          "minRateDescription": "Өте нашар",
+          "maxRateDescription": "Өте жақсы",
+          "correctAnswer": 10
+        },
+        {
+          "type": "range",
+          "name": "q9",
+          "title": "Санды аралықтан таңдаңыз (1-10 аралығында 6 мен 8 арасын таңдаңыз)",
+          "isRequired": true,
+          "min": 1,
+          "max": 10,
+          "step": 0.1,
+          "correctAnswer": [
+            6,
+            8
+          ],
+          "rangeMin": 6,
+          "rangeMax": 8
+        },
+        {
+          "type": "graph",
+          "name": "q10",
+          "title": "Графиктен нүктені белгілеңіз",
+          "isRequired": true,
+          "graphType": "scatter",
+          "xMin": 0,
+          "xMax": 10,
+          "yMin": 0,
+          "yMax": 10,
+          "correctAnswer": {
+            "x": 5,
+            "y": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Физика тесті - 10 түрлі сұрақ",
+      "description": "10 түрлі сұрақ типімен физика тесті",
+      "questions": [
+        {
+          "type": "radiogroup",
+          "name": "q1",
+          "title": "1. Жердің тартылыс күшінің үдеуі қандай?",
+          "isRequired": true,
+          "choices": [
+            {
+              "value": "9.8",
+              "text": "9.8 м/с²"
+            },
+            {
+              "value": "10",
+              "text": "10 м/с²"
+            },
+            {
+              "value": "8.9",
+              "text": "8.9 м/с²"
+            },
+            {
+              "value": "11",
+              "text": "11 м/с²"
+            }
+          ],
+          "correctAnswer": "9.8"
+        },
+        {
+          "type": "checkbox",
+          "name": "q2",
+          "title": "2. $E = mc^2$ формуласындағы символдар (көп дұрыс жауап)",
+          "isRequired": true,
+          "choices": [
+            {
+              "value": "E",
+              "text": "E - энергия"
+            },
+            {
+              "value": "m",
+              "text": "m - масса"
+            },
+            {
+              "value": "c",
+              "text": "c - жарық жылдамдығы"
+            },
+            {
+              "value": "v",
+              "text": "v - жылдамдық"
+            }
+          ],
+          "correctAnswer": [
+            "E",
+            "m",
+            "c"
+          ]
+        },
+        {
+          "type": "matrix",
+          "name": "q3",
+          "title": "3. Физикалық шамаларды сәйкестендіру",
+          "isRequired": true,
+          "columns": [
+            {
+              "value": "force",
+              "text": "Күш"
+            },
+            {
+              "value": "energy",
+              "text": "Энергия"
+            },
+            {
+              "value": "power",
+              "text": "Қуат"
+            },
+            {
+              "value": "speed",
+              "text": "Жылдамдық"
+            }
+          ],
+          "rows": [
+            {
+              "value": "newton",
+              "text": "Ньютон"
+            },
+            {
+              "value": "joule",
+              "text": "Джоуль"
+            },
+            {
+              "value": "watt",
+              "text": "Ватт"
+            },
+            {
+              "value": "mps",
+              "text": "м/с"
+            }
+          ],
+          "correctAnswer": {
+            "newton": "force",
+            "joule": "energy",
+            "watt": "power",
+            "mps": "speed"
+          }
+        },
+        {
+          "type": "ranking",
+          "name": "q4",
+          "title": "4. Электромагниттік спектрді жиілік бойынша ретімен қойыңыз",
+          "isRequired": true,
+          "choices": [
+            {
+              "value": "radio",
+              "text": "Радио толқындары"
+            },
+            {
+              "value": "visible",
+              "text": "Көрінетін жарық"
+            },
+            {
+              "value": "xray",
+              "text": "Рентген сәулелері"
+            },
+            {
+              "value": "gamma",
+              "text": "Гамма сәулелері"
+            }
+          ],
+          "correctAnswer": [
+            "radio",
+            "visible",
+            "xray",
+            "gamma"
+          ]
+        },
+        {
+          "type": "imagepicker",
+          "name": "q5",
+          "title": "5. Планеталарды таңдаңыз",
+          "isRequired": true,
+          "choices": [
+            {
+              "value": "earth",
+              "text": "Жер",
+              "imageLink": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSI0MCIgZmlsbD0iIzQyYjU4MyIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjIiLz48L3N2Zz4="
+            },
+            {
+              "value": "mars",
+              "text": "Марс",
+              "imageLink": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSI0MCIgZmlsbD0iI2Y0NDM2IiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMiIvPjwvc3ZnPg=="
+            },
+            {
+              "value": "jupiter",
+              "text": "Юпитер",
+              "imageLink": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSI0MCIgZmlsbD0iI2ZmYzEwNyIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjIiLz48L3N2Zz4="
+            },
+            {
+              "value": "saturn",
+              "text": "Сатурн",
+              "imageLink": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSI0MCIgZmlsbD0iI2ZmOTgwMCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjIiLz48L3N2Zz4="
+            }
+          ],
+          "correctAnswer": "earth"
+        },
+        {
+          "type": "text",
+          "name": "q6",
+          "title": "6. Дыбыс жылдамдығы (м/с) қандай?",
+          "isRequired": true,
+          "inputType": "number",
+          "correctAnswer": 343
+        },
+        {
+          "type": "text",
+          "name": "q7",
+          "title": "7. $\\pi$ санының шамамен мәні қандай?",
+          "isRequired": true,
+          "inputType": "number",
+          "correctAnswer": 3.14
+        },
+        {
+          "type": "text",
+          "name": "q8",
+          "title": "8. Жарық жылдамдығы (м/с) - аралықты жазу",
+          "isRequired": true,
+          "inputType": "number",
+          "correctAnswer": 300000000
+        },
+        {
+          "type": "rating",
+          "name": "q9",
+          "title": "9. Физиканы қаншалықты жақсы көресіз? (Ликерт шкаласы)",
+          "isRequired": true,
+          "rateMin": 1,
+          "rateMax": 5,
+          "minRateDescription": "Өте нашар",
+          "maxRateDescription": "Өте жақсы",
+          "correctAnswer": 5
+        },
+        {
+          "type": "dropdown",
+          "name": "q10",
+          "title": "10. Магнит өрісінің бірлігі қандай?",
+          "isRequired": true,
+          "choices": [
+            {
+              "value": "tesla",
+              "text": "Тесла"
+            },
+            {
+              "value": "ampere",
+              "text": "Ампер"
+            },
+            {
+              "value": "volt",
+              "text": "Вольт"
+            },
+            {
+              "value": "ohm",
+              "text": "Ом"
+            }
+          ],
+          "correctAnswer": "tesla"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Химия тесті - 10 түрлі сұрақ",
+      "description": "10 түрлі сұрақ типімен химия тесті",
+      "questions": [
+        {
+          "type": "radiogroup",
+          "name": "q1",
+          "title": "1. Су молекуласының формуласы қандай?",
+          "isRequired": true,
+          "choices": [
+            {
+              "value": "H2O",
+              "text": "H₂O"
+            },
+            {
+              "value": "CO2",
+              "text": "CO₂"
+            },
+            {
+              "value": "NaCl",
+              "text": "NaCl"
+            },
+            {
+              "value": "CH4",
+              "text": "CH₄"
+            }
+          ],
+          "correctAnswer": "H2O"
+        },
+        {
+          "type": "checkbox",
+          "name": "q2",
+          "title": "2. Кислородты қамтитын молекулалар (көп дұрыс жауап)",
+          "isRequired": true,
+          "choices": [
+            {
+              "value": "H2O",
+              "text": "H₂O"
+            },
+            {
+              "value": "CO2",
+              "text": "CO₂"
+            },
+            {
+              "value": "NaCl",
+              "text": "NaCl"
+            },
+            {
+              "value": "O2",
+              "text": "O₂"
+            }
+          ],
+          "correctAnswer": [
+            "H2O",
+            "CO2",
+            "O2"
+          ]
+        },
+        {
+          "type": "matrix",
+          "name": "q3",
+          "title": "3. Химиялық элементтерді сәйкестендіру",
+          "isRequired": true,
+          "columns": [
+            {
+              "value": "gold",
+              "text": "Алтын"
+            },
+            {
+              "value": "silver",
+              "text": "Күміс"
+            },
+            {
+              "value": "iron",
+              "text": "Темір"
+            },
+            {
+              "value": "copper",
+              "text": "Мыс"
+            }
+          ],
+          "rows": [
+            {
+              "value": "Au",
+              "text": "Au"
+            },
+            {
+              "value": "Ag",
+              "text": "Ag"
+            },
+            {
+              "value": "Fe",
+              "text": "Fe"
+            },
+            {
+              "value": "Cu",
+              "text": "Cu"
+            }
+          ],
+          "correctAnswer": {
+            "Au": "gold",
+            "Ag": "silver",
+            "Fe": "iron",
+            "Cu": "copper"
+          }
+        },
+        {
+          "type": "ranking",
+          "name": "q4",
+          "title": "4. Периодтық жүйедегі элементтерді атомдық нөмірі бойынша ретімен қойыңыз",
+          "isRequired": true,
+          "choices": [
+            {
+              "value": "H",
+              "text": "H (1)"
+            },
+            {
+              "value": "He",
+              "text": "He (2)"
+            },
+            {
+              "value": "Li",
+              "text": "Li (3)"
+            },
+            {
+              "value": "Be",
+              "text": "Be (4)"
+            }
+          ],
+          "correctAnswer": [
+            "H",
+            "He",
+            "Li",
+            "Be"
+          ]
+        },
+        {
+          "type": "imagepicker",
+          "name": "q5",
+          "title": "5. Химиялық элементтерді таңдаңыз",
+          "isRequired": true,
+          "choices": [
+            {
+              "value": "oxygen",
+              "text": "Кислород",
+              "imageLink": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSI0MCIgZmlsbD0iIzIxOTZmMyIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI1MCIgeT0iNTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IndoaXRlIiBmb250LXNpemU9IjE0Ij5PPC90ZXh0Pjwvc3ZnPg=="
+            },
+            {
+              "value": "hydrogen",
+              "text": "Сутегі",
+              "imageLink": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSI0MCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI1MCIgeT0iNTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9ImJsYWNrIiBmb250LXNpemU9IjE0Ij5IPC90ZXh0Pjwvc3ZnPg=="
+            },
+            {
+              "value": "carbon",
+              "text": "Көміртегі",
+              "imageLink": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSI0MCIgZmlsbD0iIzAwMDAwMCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI1MCIgeT0iNTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IndoaXRlIiBmb250LXNpemU9IjE0Ij5DPC90ZXh0Pjwvc3ZnPg=="
+            },
+            {
+              "value": "nitrogen",
+              "text": "Азот",
+              "imageLink": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSI0MCIgZmlsbD0iIzc5NTU5NSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI1MCIgeT0iNTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IndoaXRlIiBmb250LXNpemU9IjE0Ij5OPC90ZXh0Pjwvc3ZnPg=="
+            }
+          ],
+          "correctAnswer": "oxygen"
+        },
+        {
+          "type": "text",
+          "name": "q6",
+          "title": "6. Көмірқышқыл газының формуласы қандай?",
+          "isRequired": true,
+          "correctAnswer": "CO2"
+        },
+        {
+          "type": "text",
+          "name": "q7",
+          "title": "7. Тұздың химиялық формуласы қандай?",
+          "isRequired": true,
+          "correctAnswer": "NaCl"
+        },
+        {
+          "type": "text",
+          "name": "q8",
+          "title": "8. Метанның формуласы қандай?",
+          "isRequired": true,
+          "correctAnswer": "CH4"
+        },
+        {
+          "type": "rating",
+          "name": "q9",
+          "title": "9. Химияны қаншалықты жақсы көресіз? (Ликерт шкаласы)",
+          "isRequired": true,
+          "rateMin": 1,
+          "rateMax": 5,
+          "minRateDescription": "Өте нашар",
+          "maxRateDescription": "Өте жақсы",
+          "correctAnswer": 5
+        },
+        {
+          "type": "dropdown",
+          "name": "q10",
+          "title": "10. Азот элементінің символы қандай?",
+          "isRequired": true,
+          "choices": [
+            {
+              "value": "N",
+              "text": "N"
+            },
+            {
+              "value": "O",
+              "text": "O"
+            },
+            {
+              "value": "C",
+              "text": "C"
+            },
+            {
+              "value": "H",
+              "text": "H"
+            }
+          ],
+          "correctAnswer": "N"
+        }
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Математика",
+      "description": "Математикалық негіздер мен есептер",
+      "order": 1,
+      "topics": [
+        {
+          "id": 1,
+          "title": "Арифметика",
+          "description": "Негізгі арифметикалық амалдар",
+          "order": 1,
+          "chapterId": 1,
+          "surveyId": 1
+        },
+        {
+          "id": 2,
+          "title": "Геометрия",
+          "description": "Геометриялық фигуралар мен қасиеттер",
+          "order": 2,
+          "chapterId": 1,
+          "surveyId": 1
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Физика",
+      "description": "Физикалық заңдар мен құбылыстар",
+      "order": 2,
+      "topics": [
+        {
+          "id": 3,
+          "title": "Механика",
+          "description": "Қозғалыс заңдары мен күштер",
+          "order": 1,
+          "chapterId": 2,
+          "surveyId": 2
+        },
+        {
+          "id": 4,
+          "title": "Электромагнетизм",
+          "description": "Электр және магнит өрістері",
+          "order": 2,
+          "chapterId": 2,
+          "surveyId": 2
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Химия",
+      "description": "Химиялық элементтер мен реакциялар",
+      "order": 3,
+      "topics": [
+        {
+          "id": 5,
+          "title": "Органикалық химия",
+          "description": "Көміртегі қосылыстары",
+          "order": 1,
+          "chapterId": 3,
+          "surveyId": 3
+        },
+        {
+          "id": 6,
+          "title": "Бейорганикалық химия",
+          "description": "Минералдық заттар",
+          "order": 2,
+          "chapterId": 3,
+          "surveyId": 3
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": 1,
+      "title": "Арифметика",
+      "description": "Негізгі арифметикалық амалдар",
+      "order": 1,
+      "chapterId": 1,
+      "surveyId": 1
+    },
+    {
+      "id": 2,
+      "title": "Геометрия",
+      "description": "Геометриялық фигуралар мен қасиеттер",
+      "order": 2,
+      "chapterId": 1,
+      "surveyId": 1
+    },
+    {
+      "id": 3,
+      "title": "Механика",
+      "description": "Қозғалыс заңдары мен күштер",
+      "order": 1,
+      "chapterId": 2,
+      "surveyId": 2
+    },
+    {
+      "id": 4,
+      "title": "Электромагнетизм",
+      "description": "Электр және магнит өрістері",
+      "order": 2,
+      "chapterId": 2,
+      "surveyId": 2
+    },
+    {
+      "id": 5,
+      "title": "Органикалық химия",
+      "description": "Көміртегі қосылыстары",
+      "order": 1,
+      "chapterId": 3,
+      "surveyId": 3
+    },
+    {
+      "id": 6,
+      "title": "Бейорганикалық химия",
+      "description": "Минералдық заттар",
+      "order": 2,
+      "chapterId": 3,
+      "surveyId": 3
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "username": "u1",
+      "password": "1",
+      "name": "Бірінші қолданушы",
+      "role": "student"
+    },
+    {
+      "id": 2,
+      "username": "u2",
+      "password": "2",
+      "name": "Екінші қолданушы",
+      "role": "student"
+    },
+    {
+      "id": 3,
+      "username": "u3",
+      "password": "3",
+      "name": "Үшінші қолданушы",
+      "role": "student"
+    }
+  ],
+  "results": [
+    {
+      "answers": {
+        "q2": [],
+        "q4": [
+          {
+            "value": "1+1",
+            "text": "1+1 = 2"
+          },
+          {
+            "value": "1*1",
+            "text": "1×1 = 1"
+          },
+          {
+            "value": "1-1",
+            "text": "1-1 = 0"
+          },
+          {
+            "value": "2+2",
+            "text": "2+2 = 4"
+          },
+          {
+            "value": "5-1",
+            "text": "5-1 = 4"
+          }
+        ],
+        "q4_selected": [],
+        "q10": {
+          "x": 6,
+          "y": 6
+        }
+      },
+      "timeSpent": "0:17",
+      "surveyId": "1",
+      "userId": 1,
+      "timestamp": "2025-09-07T16:46:50.090Z",
+      "id": 1
+    },
+    {
+      "answers": {
+        "q2": [
+          "12",
+          "7"
+        ],
+        "q4": [],
+        "q4_selected": [
+          {
+            "value": "1-1",
+            "text": "1-1 = 0"
+          },
+          {
+            "value": "1*1",
+            "text": "1×1 = 1"
+          },
+          {
+            "value": "1+1",
+            "text": "1+1 = 2"
+          },
+          {
+            "value": "2+2",
+            "text": "2+2 = 4"
+          },
+          {
+            "value": "5-1",
+            "text": "5-1 = 4"
+          }
+        ],
+        "q1": "4",
+        "q5": "square",
+        "q6": "25",
+        "q7": "4",
+        "q8": "3.1415",
+        "q9": 6.8,
+        "q10": {
+          "x": 4,
+          "y": 3
+        }
+      },
+      "timeSpent": "0:44",
+      "surveyId": "1",
+      "userId": 2,
+      "timestamp": "2025-09-07T16:47:49.909Z",
+      "id": 2
+    },
+    {
+      "answers": {
+        "q2": [],
+        "q4": [
+          {
+            "value": "1+1",
+            "text": "1+1 = 2"
+          },
+          {
+            "value": "1*1",
+            "text": "1×1 = 1"
+          },
+          {
+            "value": "1-1",
+            "text": "1-1 = 0"
+          },
+          {
+            "value": "2+2",
+            "text": "2+2 = 4"
+          },
+          {
+            "value": "5-1",
+            "text": "5-1 = 4"
+          }
+        ],
+        "q4_selected": []
+      },
+      "timeSpent": "0:08",
+      "surveyId": "1",
+      "userId": 1,
+      "timestamp": "2025-09-07T16:49:05.357Z",
+      "id": 3
+    },
+    {
+      "answers": {
+        "q2": [],
+        "q4": [
+          {
+            "value": "1+1",
+            "text": "1+1 = 2"
+          },
+          {
+            "value": "1*1",
+            "text": "1×1 = 1"
+          },
+          {
+            "value": "1-1",
+            "text": "1-1 = 0"
+          },
+          {
+            "value": "2+2",
+            "text": "2+2 = 4"
+          },
+          {
+            "value": "5-1",
+            "text": "5-1 = 4"
+          }
+        ],
+        "q4_selected": [],
+        "q9": [
+          1,
+          10
+        ]
+      },
+      "timeSpent": "0:07",
+      "surveyId": "1",
+      "userId": 2,
+      "timestamp": "2025-09-07T17:38:01.880Z",
+      "id": 4
+    },
+    {
+      "answers": {
+        "q2": [
+          "12"
+        ],
+        "q4": [],
+        "q4_selected": [
+          {
+            "value": "1-1",
+            "text": "1-1 = 0"
+          },
+          {
+            "value": "1*1",
+            "text": "1×1 = 1"
+          },
+          {
+            "value": "1+1",
+            "text": "1+1 = 2"
+          },
+          {
+            "value": "2+2",
+            "text": "2+2 = 4"
+          },
+          {
+            "value": "5-1",
+            "text": "5-1 = 4"
+          }
+        ],
+        "q9": [
+          6,
+          8
+        ],
+        "q1": "4",
+        "q5": "square",
+        "q6": "25",
+        "q7": "4",
+        "q8": 5,
+        "q10": {
+          "x": 5,
+          "y": 7
+        }
+      },
+      "timeSpent": "0:39",
+      "surveyId": "1",
+      "userId": 3,
+      "timestamp": "2025-09-07T17:38:53.927Z",
+      "id": 5
+    },
+    {
+      "answers": {
+        "q2": [
+          "4",
+          "2",
+          "6",
+          "8"
+        ],
+        "q3": [],
+        "q3_plus": [
+          {
+            "value": "add",
+            "text": "Қосу"
+          }
+        ],
+        "q3_times": [
+          {
+            "value": "multiply",
+            "text": "Көбейту"
+          }
+        ],
+        "q3_div": [
+          {
+            "value": "divide",
+            "text": "Бөлу"
+          }
+        ],
+        "q3_minus": [
+          {
+            "value": "subtract",
+            "text": "Азайту"
+          }
+        ],
+        "q4": [],
+        "q4_selected": [
+          {
+            "value": "1-1",
+            "text": "1-1 = 0"
+          },
+          {
+            "value": "1*1",
+            "text": "1×1 = 1"
+          },
+          {
+            "value": "1+1",
+            "text": "1+1 = 2"
+          },
+          {
+            "value": "2+2",
+            "text": "2+2 = 4"
+          },
+          {
+            "value": "5-1",
+            "text": "5-1 = 4"
+          }
+        ],
+        "q9": [
+          6,
+          8
+        ],
+        "q1": "4",
+        "q5": "circle",
+        "q6": "25",
+        "q7": "4",
+        "q8": 10,
+        "q10": {
+          "x": 5,
+          "y": 7
+        }
+      },
+      "timeSpent": "0:55",
+      "surveyId": "1",
+      "userId": 1,
+      "timestamp": "2025-09-07T18:07:52.968Z",
+      "id": 6
+    },
+    {
+      "answers": {
+        "q2": [
+          "4",
+          "6",
+          "8"
+        ],
+        "q3": [],
+        "q3_plus": [
+          {
+            "value": "divide",
+            "text": "Бөлу"
+          }
+        ],
+        "q3_times": [
+          {
+            "value": "multiply",
+            "text": "Көбейту"
+          }
+        ],
+        "q3_div": [
+          {
+            "value": "add",
+            "text": "Қосу"
+          }
+        ],
+        "q3_minus": [
+          {
+            "value": "subtract",
+            "text": "Азайту"
+          }
+        ],
+        "q4": [],
+        "q4_selected": [
+          {
+            "value": "1-1",
+            "text": "1-1 = 0"
+          },
+          {
+            "value": "1*1",
+            "text": "1×1 = 1"
+          },
+          {
+            "value": "1+1",
+            "text": "1+1 = 2"
+          },
+          {
+            "value": "2+2",
+            "text": "2+2 = 4"
+          },
+          {
+            "value": "5-1",
+            "text": "5-1 = 4"
+          }
+        ],
+        "q9": [
+          5.9,
+          7.9
+        ],
+        "q1": "4",
+        "q5": "circle",
+        "q6": "25",
+        "q7": "4",
+        "q8": 10,
+        "q10": {
+          "x": 5,
+          "y": 7
+        }
+      },
+      "timeSpent": "0:38",
+      "surveyId": "1",
+      "userId": 1,
+      "timestamp": "2025-09-07T18:27:59.906Z",
+      "id": 7
+    },
+    {
+      "answers": {
+        "q2": [
+          "4",
+          "6",
+          "8"
+        ],
+        "q3": [],
+        "q3_plus": [
+          {
+            "value": "add",
+            "text": "Қосу"
+          }
+        ],
+        "q3_times": [
+          {
+            "value": "multiply",
+            "text": "Көбейту"
+          }
+        ],
+        "q3_div": [
+          {
+            "value": "divide",
+            "text": "Бөлу"
+          }
+        ],
+        "q3_minus": [
+          {
+            "value": "subtract",
+            "text": "Азайту"
+          }
+        ],
+        "q4": [],
+        "q4_selected": [
+          {
+            "value": "1-1",
+            "text": "1-1 = 0"
+          },
+          {
+            "value": "1*1",
+            "text": "1×1 = 1"
+          },
+          {
+            "value": "1+1",
+            "text": "1+1 = 2"
+          },
+          {
+            "value": "2+2",
+            "text": "2+2 = 4"
+          },
+          {
+            "value": "5-1",
+            "text": "5-1 = 4"
+          }
+        ],
+        "q9": [
+          6,
+          8
+        ],
+        "q1": "4",
+        "q5": "circle",
+        "q6": "25",
+        "q7": "4",
+        "q8": 10,
+        "q10": {
+          "x": 5,
+          "y": 7
+        }
+      },
+      "timeSpent": "0:47",
+      "surveyId": "1",
+      "userId": 2,
+      "timestamp": "2025-09-07T18:30:33.474Z",
+      "id": 8
+    },
+    {
+      "answers": {
+        "q2": [
+          "2",
+          "4",
+          "6",
+          "8"
+        ],
+        "q3": [],
+        "q3_plus": [
+          {
+            "value": "add",
+            "text": "Қосу"
+          }
+        ],
+        "q3_times": [
+          {
+            "value": "multiply",
+            "text": "Көбейту"
+          }
+        ],
+        "q3_div": [
+          {
+            "value": "divide",
+            "text": "Бөлу"
+          }
+        ],
+        "q3_minus": [
+          {
+            "value": "subtract",
+            "text": "Азайту"
+          }
+        ],
+        "q4": [],
+        "q4_selected": [
+          {
+            "value": "1-1",
+            "text": "1-1 = 0"
+          },
+          {
+            "value": "1*1",
+            "text": "1×1 = 1"
+          },
+          {
+            "value": "1+1",
+            "text": "1+1 = 2"
+          },
+          {
+            "value": "2+2",
+            "text": "2+2 = 4"
+          },
+          {
+            "value": "5-1",
+            "text": "5-1 = 4"
+          }
+        ],
+        "q9": [
+          6,
+          8
+        ],
+        "q1": "4",
+        "q5": "circle",
+        "q6": "25",
+        "q7": "4",
+        "q8": 10,
+        "q10": {
+          "x": 5,
+          "y": 7
+        }
+      },
+      "timeSpent": "0:44",
+      "surveyId": "1",
+      "userId": 2,
+      "timestamp": "2025-09-07T18:31:26.312Z",
+      "id": 9
+    },
+    {
+      "answers": {
+        "q2": [
+          "4",
+          "6",
+          "8"
+        ],
+        "q3": [],
+        "q3_plus": [
+          {
+            "value": "add",
+            "text": "Қосу"
+          }
+        ],
+        "q3_times": [
+          {
+            "value": "multiply",
+            "text": "Көбейту"
+          }
+        ],
+        "q3_div": [
+          {
+            "value": "divide",
+            "text": "Бөлу"
+          }
+        ],
+        "q3_minus": [
+          {
+            "value": "subtract",
+            "text": "Азайту"
+          }
+        ],
+        "q4": [],
+        "q4_selected": [
+          {
+            "value": "1-1",
+            "text": "1-1 = 0"
+          },
+          {
+            "value": "1*1",
+            "text": "1×1 = 1"
+          },
+          {
+            "value": "1+1",
+            "text": "1+1 = 2"
+          },
+          {
+            "value": "2+2",
+            "text": "2+2 = 4"
+          },
+          {
+            "value": "5-1",
+            "text": "5-1 = 4"
+          }
+        ],
+        "q9": [
+          6,
+          8
+        ],
+        "q1": "4",
+        "q5": "circle",
+        "q6": "25",
+        "q7": "4",
+        "q8": 10,
+        "q10": {
+          "x": 5,
+          "y": 7
+        }
+      },
+      "timeSpent": "0:51",
+      "surveyId": "1",
+      "userId": 1,
+      "timestamp": "2025-09-07T19:10:54.123Z",
+      "id": 10
+    },
+    {
+      "answers": {
+        "q2": [
+          "2",
+          "4",
+          "6",
+          "8"
+        ],
+        "q3": [],
+        "q3_plus": [
+          {
+            "value": "add",
+            "text": "Қосу"
+          }
+        ],
+        "q3_times": [
+          {
+            "value": "multiply",
+            "text": "Көбейту"
+          }
+        ],
+        "q3_div": [
+          {
+            "value": "divide",
+            "text": "Бөлу"
+          }
+        ],
+        "q3_minus": [
+          {
+            "value": "subtract",
+            "text": "Азайту"
+          }
+        ],
+        "q4": [
+          {
+            "value": "1*1",
+            "text": "1×1 = 1"
+          },
+          {
+            "value": "1-1",
+            "text": "1-1 = 0"
+          },
+          {
+            "value": "5-1",
+            "text": "5-1 = 4"
+          },
+          {
+            "value": "1+1",
+            "text": "1+1 = 2"
+          }
+        ],
+        "q4_selected": [
+          {
+            "value": "2+2",
+            "text": "2+2 = 4"
+          }
+        ],
+        "q9": [
+          6,
+          8
+        ],
+        "q1": "4",
+        "q5": "circle",
+        "q6": "25",
+        "q7": "4",
+        "q8": 10,
+        "q10": {
+          "x": 5,
+          "y": 7
+        }
+      },
+      "timeSpent": "9:32",
+      "surveyId": "1",
+      "userId": null,
+      "timestamp": "2025-09-10T12:41:48.554Z",
+      "id": 11
+    },
+    {
+      "answers": {
+        "q2": [
+          "2",
+          "4",
+          "6",
+          "8"
+        ],
+        "q3": [],
+        "q3_plus": [
+          {
+            "value": "add",
+            "text": "Қосу"
+          }
+        ],
+        "q3_times": [
+          {
+            "value": "multiply",
+            "text": "Көбейту"
+          }
+        ],
+        "q3_div": [
+          {
+            "value": "divide",
+            "text": "Бөлу"
+          }
+        ],
+        "q3_minus": [
+          {
+            "value": "subtract",
+            "text": "Азайту"
+          }
+        ],
+        "q4": [
+          {
+            "value": "1-1",
+            "text": "1-1 = 0"
+          },
+          {
+            "value": "1*1",
+            "text": "1×1 = 1"
+          },
+          {
+            "value": "1+1",
+            "text": "1+1 = 2"
+          },
+          {
+            "value": "2+2",
+            "text": "2+2 = 4"
+          }
+        ],
+        "q4_selected": [
+          {
+            "value": "5-1",
+            "text": "5-1 = 4"
+          }
+        ],
+        "q9": [
+          6,
+          8
+        ],
+        "q1": "4",
+        "q5": "circle",
+        "q6": "25",
+        "q7": "4",
+        "q8": 10,
+        "q10": {
+          "x": 5,
+          "y": 7
+        }
+      },
+      "timeSpent": "1:25",
+      "surveyId": "1",
+      "userId": 1,
+      "timestamp": "2025-09-13T07:18:00.506Z",
+      "id": 12
+    }
+  ]
+}
